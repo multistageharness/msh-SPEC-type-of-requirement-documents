@@ -1,1 +1,1 @@
-# msh-SPEC-type-of-requirement-documents
+# SPEC-type-of-requirement-documents
